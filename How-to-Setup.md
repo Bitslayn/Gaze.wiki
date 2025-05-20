@@ -69,15 +69,13 @@ It is recommended to make a keyframe for each timestamp to get the desired look!
 
 So to look forwards we'll make a keyframe at 0.5 and position our eyes however we want them to look like while looking forwards! **At 0.5s**
 
-![Looking Forwards image](https://github.com/user-attachments/assets/1a37c0eb-7570-4733-bc9d-fcff3b51bb47)
-
 We will also do the same for looking right! **At 0s**
-
-![Looking Right image](https://github.com/user-attachments/assets/b6dd78b3-ed50-4cf3-a9f0-b48c907f02ca)
 
 And a final keyframe for looking left! **At 1s**
 
-![Looking Left image](https://github.com/user-attachments/assets/35c6161c-bbac-4565-b998-93d93bd7ae22)
+<img src="https://github.com/user-attachments/assets/b6dd78b3-ed50-4cf3-a9f0-b48c907f02ca" width="30%"> <img src="https://github.com/user-attachments/assets/38cac099-b369-4186-9d84-cb9bfdcdb0b6" width="30%"> <img src="https://github.com/user-attachments/assets/35c6161c-bbac-4565-b998-93d93bd7ae22" width="30%">
+
+
 #### Vertical Movement
 We will be repeating the same steps as horizontal movement but Vertically! Watch out so you don't fall!
 
