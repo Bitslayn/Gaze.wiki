@@ -2,7 +2,7 @@
 To install Gaze API, simple download the **Gaze.lua** (Link here or here) and put the file inside your avatar.
 
 # Setting up Gaze
-For all the next steps you'll need to require the main gaze file.
+For all the next steps you'll need to require the main **Gaze.lua** file.
 Like so: 
 ```lua
 local gaze = require("Gaze")
