@@ -1,3 +1,11 @@
+# Setting up your model
+
+There are two types of eyes you can create depending on your preference, flat UV eyes and layered eyes. Layered eyes use multiple modelparts for irises, eyebrows, eyelids, and the sclera.
+
+## Layered
+
+
+
 # Basic Installation
 To install Gaze API, simple download the **Gaze.lua** (Link here or here) and put the file inside your avatar.
 
@@ -65,17 +73,17 @@ So to look forwards we'll make a keyframe at 0.5 and position our eyes however w
 
 We will also do the same for looking right! **At 0s**
 
-![Looking Right image](https://github.com/user-attachments/assets/35c6161c-bbac-4565-b998-93d93bd7ae22)
+![Looking Right image](https://github.com/user-attachments/assets/b6dd78b3-ed50-4cf3-a9f0-b48c907f02ca)
 
 And a final keyframe for looking left! **At 1s**
 
-![Looking Left image](https://github.com/user-attachments/assets/b6dd78b3-ed50-4cf3-a9f0-b48c907f02ca)
+![Looking Left image](https://github.com/user-attachments/assets/35c6161c-bbac-4565-b998-93d93bd7ae22)
 #### Vertical Movement
 We will be repeating the same steps as horizontal movement but Vertically! Watch out so you don't fall!
 
 First forwards! **At 0.5s**
 
-![Forwards Image](https://github.com/user-attachments/assets/876bc896-21ad-4c1a-822f-654fd76969af)
+![Forwards Image](https://github.com/user-attachments/assets/1a37c0eb-7570-4733-bc9d-fcff3b51bb47)
 
 Then upwards! **At 0s**
 
