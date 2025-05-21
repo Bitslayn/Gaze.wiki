@@ -154,16 +154,3 @@ local mainGaze = gaze:newGaze()
 -- We will create a newUV here in this example, providing the modelpart we just created.
 mainGaze:newUV(models.model.root.Head.Face)
 ```
-
-## Blinking TODO
-
-For either method you choose, creating a blink is the same. First we want to make an animation. The name doesn't matter as long as you path it right in the script, e.g.: `animations.SillyModel.EpicBlinkingAnimation`.
-Baby simple! Just make an animation to play whenever you blink!
-
-<img src="https://github.com/user-attachments/assets/c8e6ba15-19ad-4bb2-bba7-6df903ddb624" height="350px">
-
-Add this to the end of your code, making sure to change what is indexed for your animation.
-
-```lua
-mainGaze:newBlink(animations.model.Blink)
-```
