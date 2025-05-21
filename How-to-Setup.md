@@ -1,26 +1,44 @@
 # Setting up your model
 
-There are two types of eyes you can create depending on your preference, flat UV eyes and layered eyes. Layered eyes use multiple modelparts for irises, eyebrows, eyelids, and the sclera.
+There are two types of eyes you can create, that being **flat UV** eyes and **layered/animated** eyes. These depend entirely on preference.
 
-## Layered
+## Layered Eyes
 
+For layered eyes, you want to create modelparts for your eyes, eyelashes (optional), eyelids, and sclera (the back of your eyes). They should be evenly spaced apart, roughly 0.01 pixels apart for each. Make sure to parent your eyebrows to your eyelids so they move together.
 
+There are examples which have all this set up to download (here) -- LINK HERE
+
+<img src="https://github.com/user-attachments/assets/b0fa121a-2137-4fdf-a7ce-078b0c152ea7" height="350px"> <img src="https://github.com/user-attachments/assets/86ec3612-0c2e-470a-a540-b746de9d23aa" height="350px">
+
+## UV Eyes
+
+UV eyes are a bit easier to make, requiring only a texture. To begin, make a separate texture, and make it 3x the width and height of your face texture. If your face is 8x8 pixels, this texture should be 24x24 pixels.
+
+<img src="https://github.com/user-attachments/assets/47f5fb0e-55d0-4d68-84b9-a552315a33b4" height="350px">
 
 # Basic Installation
+
 To install Gaze API, simple download the **Gaze.lua** (Link here or here) and put the file inside your avatar.
 
 # Setting up Gaze
+
 For all the next steps you'll need to require the main **Gaze.lua** file.
-Like so: 
+Like so:
+
 ```lua
 local gaze = require("Gaze")
 ```
+
 If you put **Gaze.lua** inside a folder it would be:
+
 ```lua
 local gaze = require("folderName.Gaze")
 ```
+
 ## New Eye Animation
+
 ### Frontal Eyes
+
 ```lua
 local gaze = require("Gaze") -- Require reminder !
 
@@ -35,11 +53,13 @@ mainGaze:newAnim(animations.model.LookHorizontal, animations.model.LookVertical)
 -- We also created a blink animation**, so we will put it here as well!
 mainGaze:newBlink(animations.model.Blink)
 ```
-\* See [Advanced Setup](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Advanced-Setup). 
 
-\** See [Setting up a Blink Animation](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Blinking).
+\* See [Advanced Setup](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Advanced-Setup).
+
+\*\* See [Setting up a Blink Animation](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Blinking).
 
 ### Side Eyes
+
 ```lua
 local gaze = require("Gaze") -- Reminder ! :3
 
@@ -54,50 +74,52 @@ mainGaze:newAnim(animations.model.LookHorizontal, animations.model.LookVertical)
 -- We also created a blink animation**, so we will put it here.
 mainGaze:newBlink(animations.model.Blink)
 ```
-\* See [Advanced Setup](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Advanced-Setup). 
 
-\** See [Setting up a Blink Animation](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Blinking).
+\* See [Advanced Setup](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Advanced-Setup).
+
+\*\* See [Setting up a Blink Animation](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Blinking).
 
 ### Setting up a Gaze Eye Animation
+
 #### Horizontal Movement
+
 In our setup from earlier (link here), we decided to use `:newAnim()` for the movement of the eyes.
 So let's set that up! First we want to make an animation. The name doesn't matter as long as you path it right in the script, e.g.: `animations.SillyModel.LookingHorizontal`.
 
-Gaze sets the time of the animation according to if it's looking left right or forwards, the timestamps being: 0s - 0.5s - 1s respectively.
+Gaze sets the time of the animation according to if it's looking left, right or forwards, the timestamps being: 0s - 0.5s - 1s respectively.
 It is recommended to make a keyframe for each timestamp to get the desired look!
-*(By the way, the little flags are just decorational)*
+_(By the way, the little flags are just decorational)_
+
+These are our left, not the player's left.
 
 So to look forwards we'll make a keyframe at 0.5 and position our eyes however we want them to look like while looking forwards! **At 0.5s**
 
-We will also do the same for looking right! **At 0s**
+We will also do the same for looking left! **At 0s**
 
-And a final keyframe for looking left! **At 1s**
+And a final keyframe for looking right! **At 1s**
 
-<img src="https://github.com/user-attachments/assets/b6dd78b3-ed50-4cf3-a9f0-b48c907f02ca" width="30%"> <img src="https://github.com/user-attachments/assets/38cac099-b369-4186-9d84-cb9bfdcdb0b6" width="30%"> <img src="https://github.com/user-attachments/assets/35c6161c-bbac-4565-b998-93d93bd7ae22" width="30%">
-
+<img src="https://github.com/user-attachments/assets/b6dd78b3-ed50-4cf3-a9f0-b48c907f02ca" height="350px"> <img src="https://github.com/user-attachments/assets/38cac099-b369-4186-9d84-cb9bfdcdb0b6" height="350px"> <img src="https://github.com/user-attachments/assets/35c6161c-bbac-4565-b998-93d93bd7ae22" height="350px">
 
 #### Vertical Movement
+
 We will be repeating the same steps as horizontal movement but Vertically! Watch out so you don't fall!
 
-First forwards! **At 0.5s**
+First upwards! **At 0s** - Then forwards! **At 0.5s** - Then downwards! **At 1s**
 
-![Forwards Image](https://github.com/user-attachments/assets/1a37c0eb-7570-4733-bc9d-fcff3b51bb47)
+<img src="https://github.com/user-attachments/assets/8d4de326-0e3a-4106-be2a-14725c1c636e" height="350px"> <img src="https://github.com/user-attachments/assets/38cac099-b369-4186-9d84-cb9bfdcdb0b6" height="350px"> <img src="https://github.com/user-attachments/assets/c7a513f5-6d1a-4e1b-97f7-a2c38d5a745c" height="350px">
 
-Then upwards! **At 0s**
-
-![Upwards Image](https://github.com/user-attachments/assets/8d4de326-0e3a-4106-be2a-14725c1c636e)
-
-Then downwards! **At 1s**
-
-![Downwards image](https://github.com/user-attachments/assets/c7a513f5-6d1a-4e1b-97f7-a2c38d5a745c)
 #### Blinking
+
 In our setup from earlier (link here), we decided to use `:newBlink()` for the blinking of the eyes.
 First we want to make an animation. The name doesn't matter as long as you path it right in the script, e.g.: `animations.SillyModel.EpicBlinkingAnimation`.
 Baby simple! Just make an animation to play whenever you blink!
-![Blockbench_LKSFO81iv5](https://github.com/user-attachments/assets/c8e6ba15-19ad-4bb2-bba7-6df903ddb624)
+
+<img src="https://github.com/user-attachments/assets/c8e6ba15-19ad-4bb2-bba7-6df903ddb624" height="350px">
 
 ## New Eye Classic
+
 ### Frontal Eyes
+
 ```lua
 local gaze = require("Gaze") -- Remember to save it and require it like this!!!
 
@@ -116,10 +138,13 @@ mainGaze:newEye(Irises.RightIris, 1.25, 0.25, 0.5, 0.5)
 -- We also created a blink animation**, so we will put it here.
 mainGaze:newBlink(animations.model.Blink)
 ```
-\* See [Advanced Setup](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Advanced-Setup). 
 
-\** See [Setting up a Blink Animation](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Blinking).
+\* See [Advanced Setup](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Advanced-Setup).
+
+\*\* See [Setting up a Blink Animation](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Blinking).
+
 ### Side Eyes
+
 ```lua
 local gaze = require("Gaze") -- Don't gogor!!!
 
@@ -140,11 +165,15 @@ mainGaze:newEye(Irises.RightIris, 1, 0.25, 0.5, 0.5, true)
 -- We also created a blink animation**,, so we will put it here.
 mainGaze:newBlink(animations.model.Blink)
 ```
-\* See [Advanced Setup](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Advanced-Setup). 
 
-\** See [Setting up a Blink Animation](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Blinking).
+\* See [Advanced Setup](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Advanced-Setup).
+
+\*\* See [Setting up a Blink Animation](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Blinking).
+
 ## New Eye UV
+
 ### Frontal Eyes (UNFINISHED)
+
 Pixel Look? Never heard of her.
 Let's setup UV Frontal Eyes!
 
@@ -160,11 +189,13 @@ mainGaze:newUV(models.model.root.Head.Face)
 -- We also created a blink animation**, so we will put it here.
 mainGaze:newBlink(animations.model.Blink)
 ```
-\* See [Advanced Setup](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Advanced-Setup). 
 
-\** See [Setting up a Blink Animation](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Blinking).
+\* See [Advanced Setup](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Advanced-Setup).
+
+\*\* See [Setting up a Blink Animation](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Blinking).
 
 ![UV Face Atlas](https://github.com/user-attachments/assets/47f5fb0e-55d0-4d68-84b9-a552315a33b4)
+
 ### Side Eyes (UNFINISHED)
 
 Left face.
@@ -174,8 +205,11 @@ Left face.
 Right face.
 
 ![UV Right Face Atlas](https://github.com/user-attachments/assets/9940c308-b8a9-48c0-a031-c3035b6b13fe)
+
 # Advanced Setup
+
 ### Multiple Frontal Eyes
+
 ```lua
 local gaze = require("Gaze") -- Reminder!
 
@@ -230,4 +264,5 @@ left.config.faceDirection = true
 right.config.faceDirection = true
 
 ```
-\** See [Setting up a Gaze Eye Animation](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Setting-up-a-Gaze-Eye-Animation).
+
+\*\* See [Setting up a Gaze Eye Animation](https://github.com/Bitslayn/Gaze/wiki/How-to-Setup#Setting-up-a-Gaze-Eye-Animation).
