@@ -98,7 +98,7 @@ We will also do the same for looking left! **At 0s**
 
 And a final keyframe for looking right! **At 1s**
 
-<img src="https://github.com/user-attachments/assets/b6dd78b3-ed50-4cf3-a9f0-b48c907f02ca" height="30%"> <img src="https://github.com/user-attachments/assets/38cac099-b369-4186-9d84-cb9bfdcdb0b6" height="30%"> <img src="https://github.com/user-attachments/assets/35c6161c-bbac-4565-b998-93d93bd7ae22" height="30%">
+<img src="https://github.com/user-attachments/assets/b6dd78b3-ed50-4cf3-a9f0-b48c907f02ca" width="30%"> <img src="https://github.com/user-attachments/assets/38cac099-b369-4186-9d84-cb9bfdcdb0b6" width="30%"> <img src="https://github.com/user-attachments/assets/35c6161c-bbac-4565-b998-93d93bd7ae22" width="30%">
 
 #### Vertical Movement
 
@@ -106,7 +106,7 @@ We will be repeating the same steps as horizontal movement but Vertically! Watch
 
 First upwards! **At 0s** - Then forwards! **At 0.5s** - Then downwards! **At 1s**
 
-<img src="https://github.com/user-attachments/assets/8d4de326-0e3a-4106-be2a-14725c1c636e" height="30%"> <img src="https://github.com/user-attachments/assets/38cac099-b369-4186-9d84-cb9bfdcdb0b6" height="30%"> <img src="https://github.com/user-attachments/assets/c7a513f5-6d1a-4e1b-97f7-a2c38d5a745c" height="30%">
+<img src="https://github.com/user-attachments/assets/8d4de326-0e3a-4106-be2a-14725c1c636e" width="30%"> <img src="https://github.com/user-attachments/assets/38cac099-b369-4186-9d84-cb9bfdcdb0b6" width="30%"> <img src="https://github.com/user-attachments/assets/c7a513f5-6d1a-4e1b-97f7-a2c38d5a745c" width="30%">
 
 #### Blinking
 
