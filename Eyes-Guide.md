@@ -2,7 +2,7 @@
 
 For layered eyes, you want to create modelparts for your eyes, brows (optional), eyelids, and sclera (the back of your eyes). They should be evenly spaced apart, roughly 0.01 pixels apart for each. Make sure to parent your eyebrows to your eyelids so they move together.
 
-You can download example avatars with all this done for you LINK HERE
+You can download example avatars with all this done for you [here](https://github.com/Bitslayn/Gaze/releases/latest)
 
 <img src="https://github.com/user-attachments/assets/b0fa121a-2137-4fdf-a7ce-078b0c152ea7" width="50%"> <img src="https://github.com/user-attachments/assets/86ec3612-0c2e-470a-a540-b746de9d23aa" width="30%">
 
