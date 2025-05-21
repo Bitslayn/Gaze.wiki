@@ -8,7 +8,7 @@ You can download example avatars with all this done for you LINK HERE
 
 For the next part, this depends again on preference, whether you want to create animations to control your eyes or have it done similarly to SquAPI eyes.
 
-## Animation method
+## Animation Method
 
 ### Horizontal Movement
 
@@ -36,7 +36,7 @@ We will be repeating the same steps as horizontal movement but Vertically! Watch
 
 <img src="https://github.com/user-attachments/assets/8d4de326-0e3a-4106-be2a-14725c1c636e" width="30%"> <img src="https://github.com/user-attachments/assets/38cac099-b369-4186-9d84-cb9bfdcdb0b6" width="30%"> <img src="https://github.com/user-attachments/assets/c7a513f5-6d1a-4e1b-97f7-a2c38d5a745c" width="30%">
 
-### Setting up Gaze
+### Setting up the code
 
 Made you look! This step also involves some code, but it's super simple so don't go bailing on me now. Make sure you index your own animations and don't just copy and paste the code.
 
@@ -58,9 +58,9 @@ mainGaze:newAnim(
 
 If you don't know how to index animations, please follow the [Figura Animations Tutorial](https://figura-wiki.pages.dev/tutorials/Animations)
 
-## SquAPI method
+## Classic Method
 
-The main difference between the two code snippets below is based on if your eyes are on the side of your head or the front.
+This method is similar to how eyes are set up in SquAPI. Depending on where your eyes are placed, you'll want to follow the corresponding example.
 
 ### Frontal Eyes
 
@@ -106,7 +106,7 @@ mainGaze:newEye(Irises.LeftIris, -0.25, -1.25, 0.5, 0.5, true)
 mainGaze:newEye(Irises.RightIris, 1.25, 0.25, 0.5, 0.5, true)
 ```
 
-## Blinking
+# Blinking
 
 For either method you choose, creating a blink is the same. First we want to make an animation. The name doesn't matter as long as you path it right in the script, e.g.: `animations.SillyModel.EpicBlinkingAnimation`.
 Baby simple! Just make an animation to play whenever you blink!
