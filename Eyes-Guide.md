@@ -36,7 +36,7 @@ We will be repeating the same steps as horizontal movement but Vertically! Watch
 
 <img src="https://github.com/user-attachments/assets/8d4de326-0e3a-4106-be2a-14725c1c636e" width="30%"> <img src="https://github.com/user-attachments/assets/38cac099-b369-4186-9d84-cb9bfdcdb0b6" width="30%"> <img src="https://github.com/user-attachments/assets/c7a513f5-6d1a-4e1b-97f7-a2c38d5a745c" width="30%">
 
-### Setting up the code
+### Animation Code
 
 Made you look! This step also involves some code, but it's super simple so don't go bailing on me now. Make sure you index your own animations and don't just copy and paste the code.
 
@@ -139,7 +139,7 @@ Click on the **NORTH** face and move the UV so that it's in the center of the 9 
 
 <img src="https://github.com/user-attachments/assets/0345ce2c-ceba-456f-ac3d-d339dc7915ab">
 
-## Setting up your code
+## UV Code
 
 This method is similar to how eyes are set up in SquAPI. Depending on where your eyes are placed, you'll want to follow the corresponding example.
 
