@@ -155,7 +155,7 @@ local mainGaze = gaze:newGaze()
 mainGaze:newUV(models.model.root.Head.Face)
 ```
 
-# Blinking
+## Blinking TODO
 
 For either method you choose, creating a blink is the same. First we want to make an animation. The name doesn't matter as long as you path it right in the script, e.g.: `animations.SillyModel.EpicBlinkingAnimation`.
 Baby simple! Just make an animation to play whenever you blink!
