@@ -8,7 +8,7 @@ For layered eyes, you want to create modelparts for your eyes, eyelashes (option
 
 There are examples which have all this set up to download (here) -- LINK HERE
 
-<img src="https://github.com/user-attachments/assets/b0fa121a-2137-4fdf-a7ce-078b0c152ea7" height="350px"> <img src="https://github.com/user-attachments/assets/86ec3612-0c2e-470a-a540-b746de9d23aa" height="350px">
+<img src="https://github.com/user-attachments/assets/b0fa121a-2137-4fdf-a7ce-078b0c152ea7" width="50%"> <img src="https://github.com/user-attachments/assets/86ec3612-0c2e-470a-a540-b746de9d23aa" width="30%">
 
 ## UV Eyes
 
