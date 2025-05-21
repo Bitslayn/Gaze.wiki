@@ -106,6 +106,55 @@ mainGaze:newEye(Irises.LeftIris, -0.25, -1.25, 0.5, 0.5, true)
 mainGaze:newEye(Irises.RightIris, 1.25, 0.25, 0.5, 0.5, true)
 ```
 
+## Blinking
+
+For either method you choose, creating a blink is the same. First we want to make an animation. The name doesn't matter as long as you path it right in the script, e.g.: `animations.SillyModel.EpicBlinkingAnimation`.
+Baby simple! Just make an animation to play whenever you blink!
+
+<img src="https://github.com/user-attachments/assets/c8e6ba15-19ad-4bb2-bba7-6df903ddb624" height="350px">
+
+Add this to the end of your code, making sure to change what is indexed for your animation.
+
+```lua
+mainGaze:newBlink(animations.model.Blink)
+```
+
+# UV Eyes
+
+UV eyes are a bit easier to make, requiring only a texture. To begin, make a separate texture, and make it 3x the width and height of your face texture. If your face is 8x8 pixels, this texture should be 24x24 pixels.
+
+For this guide, we will use the default Figura avatar with this face template.
+
+<img src="https://github.com/user-attachments/assets/47f5fb0e-55d0-4d68-84b9-a552315a33b4" height="240px">
+
+Hide the front face texture,
+
+<img src="https://github.com/user-attachments/assets/99d75d4c-33a8-43c5-8afd-7785db770c0e" height="350px">
+
+then create a new cube, scaling it to the size of your face.
+
+<img src="https://github.com/user-attachments/assets/798d64aa-c603-4248-b1be-2bbcd9a64769" height="350px">
+
+Click on the **NORTH** face and move the UV so that it's in the center of the 9 faces.
+
+<img src="https://github.com/user-attachments/assets/0345ce2c-ceba-456f-ac3d-d339dc7915ab">
+
+## Setting up your code
+
+This method is similar to how eyes are set up in SquAPI. Depending on where your eyes are placed, you'll want to follow the corresponding example.
+
+```lua
+local gaze = require("Gaze") -- Reminder once more (I'll do this everytime)
+
+-- Create a new gaze
+-- See advanced setup if you have multiple heads,
+-- or your main head doesn't use the head parent type
+local mainGaze = gaze:newGaze()
+
+-- We will create a newUV here in this example, providing the modelpart we just created.
+mainGaze:newUV(models.model.root.Head.Face)
+```
+
 # Blinking
 
 For either method you choose, creating a blink is the same. First we want to make an animation. The name doesn't matter as long as you path it right in the script, e.g.: `animations.SillyModel.EpicBlinkingAnimation`.
