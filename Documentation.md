@@ -117,7 +117,7 @@ Debug mode draws a line of particles from all gazes of all players to their gaze
 
 # FOXGaze
 
-This class uses methods from FOXGaze.Generic
+This class uses methods from [FOXGaze.Generic](#foxgazegeneric)
 
 ## Creating gaze children
 
@@ -455,7 +455,7 @@ Removes this FOXGaze object
 
 # FOXGaze.Eye
 
-This class uses methods from FOXGaze.Generic
+This class uses methods from [FOXGaze.Generic](#foxgazegeneric)
 
 ## Fields
 
@@ -473,7 +473,7 @@ This class uses methods from FOXGaze.Generic
 
 # FOXGaze.Animation
 
-This class uses methods from FOXGaze.Generic
+This class uses methods from [FOXGaze.Generic](#foxgazegeneric)
 
 ## Fields
 
@@ -485,7 +485,7 @@ This class uses methods from FOXGaze.Generic
 
 # FOXGaze.UV
 
-This class uses methods from FOXGaze.Generic
+This class uses methods from [FOXGaze.Generic](#foxgazegeneric)
 
 ## Fields
 
@@ -493,7 +493,7 @@ This class uses methods from FOXGaze.Generic
 
 # FOXGaze.Blink
 
-This class uses methods from FOXGaze.Generic
+This class uses methods from [FOXGaze.Generic](#foxgazegeneric)
 
 ## Fields
 
