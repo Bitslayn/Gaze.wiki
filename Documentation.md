@@ -19,8 +19,8 @@ $\color{#FF0000}{*}$ required
 
 **Returns:**
 
-| Type    | Description             |
-| ------- | ----------------------- |
+| Type                | Description             |
+| ------------------- | ----------------------- |
 | [FOXGaze](#foxgaze) | The created gaze object |
 
 ```lua
@@ -39,14 +39,14 @@ Sets the target override for all gazes of all players. This is only applied on t
 
 $\color{#FF0000}{*}$ required
 
-| Name   | Type          | Description |
-| ------ | ------------- | ----------- |
-| target | FOXGazeTarget | -           |
+| Name   | Type                     | Description |
+| ------ | ------------------------ | ----------- |
+| target | Vector2\|Vector3\|Entity | -           |
 
 **Returns:**
 
-| Type       | Description               |
-| ---------- | ------------------------- |
+| Type                      | Description               |
+| ------------------------- | ------------------------- |
 | [FOXGazeAPI](#foxgazeapi) | Returns self for chaining |
 
 ```lua
@@ -61,8 +61,8 @@ Returns the viewer's target override
 
 **Returns:**
 
-| Type       | Description               |
-| ---------- | ------------------------- |
+| Type                      | Description               |
+| ------------------------- | ------------------------- |
 | [FOXGazeAPI](#foxgazeapi) | Returns self for chaining |
 
 ```lua
@@ -89,8 +89,8 @@ $\color{#FF0000}{*}$ required
 
 **Returns:**
 
-| Type       | Description               |
-| ---------- | ------------------------- |
+| Type                      | Description               |
+| ------------------------- | ------------------------- |
 | [FOXGazeAPI](#foxgazeapi) | Returns self for chaining |
 
 ```lua
@@ -107,8 +107,8 @@ Debug mode draws a line of particles from all gazes of all players to their gaze
 
 **Returns:**
 
-| Type       | Description               |
-| ---------- | ------------------------- |
+| Type                      | Description               |
+| ------------------------- | ------------------------- |
 | [FOXGazeAPI](#foxgazeapi) | Returns self for chaining |
 
 ```lua
@@ -150,8 +150,8 @@ $\color{#FF0000}{*}$ required
 
 **Returns:**
 
-| Type        | Description            |
-| ----------- | ---------------------- |
+| Type                       | Description            |
+| -------------------------- | ---------------------- |
 | [FOXGaze.Eye](#foxgazeeye) | The created eye object |
 
 ```lua
@@ -182,8 +182,8 @@ $\color{#FF0000}{*}$ required
 
 **Returns:**
 
-| Type              | Description                  |
-| ----------------- | ---------------------------- |
+| Type                                   | Description                  |
+| -------------------------------------- | ---------------------------- |
 | [FOXGaze.Animation](#foxgazeanimation) | The created animation object |
 
 ```lua
@@ -210,8 +210,8 @@ $\color{#FF0000}{*}$ required
 
 **Returns:**
 
-| Type       | Description           |
-| ---------- | --------------------- |
+| Type                     | Description           |
+| ------------------------ | --------------------- |
 | [FOXGaze.UV](#foxgazeuv) | The created UV object |
 
 ```lua
@@ -236,8 +236,8 @@ $\color{#FF0000}{*}$ required
 
 **Returns:**
 
-| Type          | Description              |
-| ------------- | ------------------------ |
+| Type                           | Description              |
+| ------------------------------ | ------------------------ |
 | [FOXGaze.Blink](#foxgazeblink) | The created blink object |
 
 ```lua
@@ -256,14 +256,14 @@ Sets this gaze's target override
 
 $\color{#FF0000}{*}$ required
 
-| Name   | Type          | Description |
-| ------ | ------------- | ----------- |
-| target | FOXGazeTarget | -           |
+| Name   | Type                     | Description |
+| ------ | ------------------------ | ----------- |
+| target | Vector2\|Vector3\|Entity | -           |
 
 **Returns:**
 
-| Type    | Description               |
-| ------- | ------------------------- |
+| Type                | Description               |
+| ------------------- | ------------------------- |
 | [FOXGaze](#foxgaze) | Returns self for chaining |
 
 ```lua
@@ -278,9 +278,9 @@ Returns the target or nil
 
 **Returns:**
 
-| Type          | Description |
-| ------------- | ----------- |
-| FOXGazeTarget | -           |
+| Type                     | Description |
+| ------------------------ | ----------- |
+| Vector2\|Vector3\|Entity | -           |
 
 ```lua
 -- WIP
@@ -294,9 +294,9 @@ Returns the target override or nil
 
 **Returns:**
 
-| Type          | Description |
-| ------------- | ----------- |
-| FOXGazeTarget | -           |
+| Type                     | Description |
+| ------------------------ | ----------- |
+| Vector2\|Vector3\|Entity | -           |
 
 ```lua
 -- WIP
@@ -312,8 +312,8 @@ Sets the current gaze as primary, allowing this gaze to set the vanilla head off
 
 **Returns:**
 
-| Type    | Description              |
-| ------- | ------------------------ |
+| Type                | Description              |
+| ------------------- | ------------------------ |
 | [FOXGaze](#foxgaze) | Return self for chaining |
 
 ```lua
@@ -363,8 +363,8 @@ Enables this FOXGaze object
 
 **Returns:**
 
-| Type            | Description               |
-| --------------- | ------------------------- |
+| Type                               | Description               |
+| ---------------------------------- | ------------------------- |
 | [FOXGaze.Generic](#foxgazegeneric) | Returns self for chaining |
 
 ```lua
@@ -379,8 +379,8 @@ Disables this FOXGaze object
 
 **Returns:**
 
-| Type            | Description               |
-| --------------- | ------------------------- |
+| Type                               | Description               |
+| ---------------------------------- | ------------------------- |
 | [FOXGaze.Generic](#foxgazegeneric) | Returns self for chaining |
 
 ```lua
@@ -403,8 +403,8 @@ $\color{#FF0000}{*}$ required
 
 **Returns:**
 
-| Type            | Description               |
-| --------------- | ------------------------- |
+| Type                               | Description               |
+| ---------------------------------- | ------------------------- |
 | [FOXGaze.Generic](#foxgazegeneric) | Returns self for chaining |
 
 ```lua
@@ -419,8 +419,8 @@ Resets this FOXGaze object to its initial position
 
 **Returns:**
 
-| Type            | Description               |
-| --------------- | ------------------------- |
+| Type                               | Description               |
+| ---------------------------------- | ------------------------- |
 | [FOXGaze.Generic](#foxgazegeneric) | Returns self for chaining |
 
 ```lua
