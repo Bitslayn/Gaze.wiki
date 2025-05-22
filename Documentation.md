@@ -21,7 +21,7 @@ $\color{#FF0000}{*}$ required
 
 | Type    | Description             |
 | ------- | ----------------------- |
-| FOXGaze | The created gaze object |
+| [FOXGaze](#foxgaze) | The created gaze object |
 
 ```lua
 -- WIP
@@ -47,7 +47,7 @@ $\color{#FF0000}{*}$ required
 
 | Type       | Description               |
 | ---------- | ------------------------- |
-| FOXGazeAPI | Returns self for chaining |
+| [FOXGazeAPI](#foxgazeapi) | Returns self for chaining |
 
 ```lua
 -- WIP
@@ -63,7 +63,7 @@ Returns the viewer's target override
 
 | Type       | Description               |
 | ---------- | ------------------------- |
-| FOXGazeAPI | Returns self for chaining |
+| [FOXGazeAPI](#foxgazeapi) | Returns self for chaining |
 
 ```lua
 -- WIP
@@ -91,7 +91,7 @@ $\color{#FF0000}{*}$ required
 
 | Type       | Description               |
 | ---------- | ------------------------- |
-| FOXGazeAPI | Returns self for chaining |
+| [FOXGazeAPI](#foxgazeapi) | Returns self for chaining |
 
 ```lua
 -- WIP
@@ -109,7 +109,7 @@ Debug mode draws a line of particles from all gazes of all players to their gaze
 
 | Type       | Description               |
 | ---------- | ------------------------- |
-| FOXGazeAPI | Returns self for chaining |
+| [FOXGazeAPI](#foxgazeapi) | Returns self for chaining |
 
 ```lua
 -- WIP
@@ -152,7 +152,7 @@ $\color{#FF0000}{*}$ required
 
 | Type        | Description            |
 | ----------- | ---------------------- |
-| FOXGaze.Eye | The created eye object |
+| [FOXGaze.Eye](#foxgazeeye) | The created eye object |
 
 ```lua
 -- WIP
@@ -184,7 +184,7 @@ $\color{#FF0000}{*}$ required
 
 | Type              | Description                  |
 | ----------------- | ---------------------------- |
-| FOXGaze.Animation | The created animation object |
+| [FOXGaze.Animation](#foxgazeanimation) | The created animation object |
 
 ```lua
 -- WIP
@@ -212,7 +212,7 @@ $\color{#FF0000}{*}$ required
 
 | Type       | Description           |
 | ---------- | --------------------- |
-| FOXGaze.UV | The created UV object |
+| [FOXGaze.UV](#foxgazeuv) | The created UV object |
 
 ```lua
 -- WIP
@@ -238,7 +238,7 @@ $\color{#FF0000}{*}$ required
 
 | Type          | Description              |
 | ------------- | ------------------------ |
-| FOXGaze.Blink | The created blink object |
+| [FOXGaze.Blink](#foxgazeblink) | The created blink object |
 
 ```lua
 -- WIP
@@ -264,7 +264,7 @@ $\color{#FF0000}{*}$ required
 
 | Type    | Description               |
 | ------- | ------------------------- |
-| FOXGaze | Returns self for chaining |
+| [FOXGaze](#foxgaze) | Returns self for chaining |
 
 ```lua
 -- WIP
@@ -314,7 +314,7 @@ Sets the current gaze as primary, allowing this gaze to set the vanilla head off
 
 | Type    | Description              |
 | ------- | ------------------------ |
-| FOXGaze | Return self for chaining |
+| [FOXGaze](#foxgaze) | Return self for chaining |
 
 ```lua
 -- WIP
@@ -365,7 +365,7 @@ Enables this FOXGaze object
 
 | Type            | Description               |
 | --------------- | ------------------------- |
-| FOXGaze.Generic | Returns self for chaining |
+| [FOXGaze.Generic](#foxgazegeneric) | Returns self for chaining |
 
 ```lua
 -- WIP
@@ -381,7 +381,7 @@ Disables this FOXGaze object
 
 | Type            | Description               |
 | --------------- | ------------------------- |
-| FOXGaze.Generic | Returns self for chaining |
+| [FOXGaze.Generic](#foxgazegeneric) | Returns self for chaining |
 
 ```lua
 -- WIP
@@ -405,7 +405,7 @@ $\color{#FF0000}{*}$ required
 
 | Type            | Description               |
 | --------------- | ------------------------- |
-| FOXGaze.Generic | Returns self for chaining |
+| [FOXGaze.Generic](#foxgazegeneric) | Returns self for chaining |
 
 ```lua
 -- WIP
@@ -421,7 +421,7 @@ Resets this FOXGaze object to its initial position
 
 | Type            | Description               |
 | --------------- | ------------------------- |
-| FOXGaze.Generic | Returns self for chaining |
+| [FOXGaze.Generic](#foxgazegeneric) | Returns self for chaining |
 
 ```lua
 -- WIP
