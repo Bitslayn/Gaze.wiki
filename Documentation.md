@@ -12,10 +12,10 @@ Gazes can have eyes, animations that follow your gaze, UV eyes, and blinking ani
 
 $\color{#FF0000}{*}$ required
 
-| Name     | Type      | Description |
-| -------- | --------- | ----------- |
-| head     | ModelPart | -           |
-| eyePivot | ModelPart | -           |
+| Name     | Type      | Description                                       |
+| -------- | --------- | ------------------------------------------------- |
+| head     | ModelPart | The head ModelPart                                |
+| eyePivot | ModelPart | A pivot where your eyes are on the head ModelPart |
 
 **Returns:**
 
@@ -34,6 +34,14 @@ $\color{#FF0000}{*}$ required
 ### `setGlobalTargetOverride()`
 
 Sets the target override for all gazes of all players. This is only applied on the host.
+
+If this is a Vector2, it moves your eyes to that position on the face, starting from 0, 0 being the center, 1, 1 being upper left, and -1, -1 being lower left.
+
+If this is a Vector3, makes the eyes track that block coordinate.
+
+If this is an entity, makes the eyes track that entity.
+
+If this is nil, unsets the current override.
 
 **Parameters:**
 
@@ -139,14 +147,14 @@ If the eye is on the side of the head, make set side to true
 
 $\color{#FF0000}{*}$ required
 
-| Name                         | Type      | Description |
-| ---------------------------- | --------- | ----------- |
-| element $\color{#FF0000}{*}$ | ModelPart | -           |
-| left                         | number    | -           |
-| right                        | number    | -           |
-| up                           | number    | -           |
-| down                         | number    | -           |
-| side                         | boolean   | -           |
+| Name                         | Type      | Description                                                                                                          |
+| ---------------------------- | --------- | -------------------------------------------------------------------------------------------------------------------- |
+| element $\color{#FF0000}{*}$ | ModelPart | The eye ModelPart                                                                                                    |
+| left                         | number    | `0.25` How far to the left this eye can move from its initial position                                               |
+| right                        | number    | `1.25` How far to the right this eye can move from its initial position                                              |
+| up                           | number    | `0.5` How far up this eye can move from its initial position                                                         |
+| down                         | number    | `0.5` How far down this eye can move from its initial position                                                       |
+| side                         | boolean   | `false` If this eye is on the side of the head. If this is a left eye, the left and right bounds should be negative. |
 
 **Returns:**
 
@@ -174,11 +182,11 @@ The dampen argument can be a number from 0 to 1, with 0 being default with no da
 
 $\color{#FF0000}{*}$ required
 
-| Name                            | Type      | Description |
-| ------------------------------- | --------- | ----------- |
-| horizontal $\color{#FF0000}{*}$ | Animation | -           |
-| vertical $\color{#FF0000}{*}$   | Animation | -           |
-| dampen                          | number    | -           |
+| Name                            | Type      | Description                                                          |
+| ------------------------------- | --------- | -------------------------------------------------------------------- |
+| horizontal $\color{#FF0000}{*}$ | Animation | The horizontal animation                                             |
+| vertical $\color{#FF0000}{*}$   | Animation | The vertical animation                                               |
+| dampen                          | number    | `0` How much dampening should be applied when lerping the animations |
 
 **Returns:**
 
@@ -204,9 +212,9 @@ The top right face should look up-right, and the bottom left face should look bo
 
 $\color{#FF0000}{*}$ required
 
-| Name                         | Type      | Description |
-| ---------------------------- | --------- | ----------- |
-| element $\color{#FF0000}{*}$ | ModelPart | -           |
+| Name                         | Type      | Description                                                                               |
+| ---------------------------- | --------- | ----------------------------------------------------------------------------------------- |
+| element $\color{#FF0000}{*}$ | ModelPart | The ModelPart to apply UV transformations to. This should NOT just be your head ModelPart |
 
 **Returns:**
 
@@ -230,9 +238,9 @@ The animation will play randomly when the player isn't sleeping
 
 $\color{#FF0000}{*}$ required
 
-| Name                           | Type      | Description |
-| ------------------------------ | --------- | ----------- |
-| animation $\color{#FF0000}{*}$ | Animation | -           |
+| Name                           | Type      | Description            |
+| ------------------------------ | --------- | ---------------------- |
+| animation $\color{#FF0000}{*}$ | Animation | The blinking animation |
 
 **Returns:**
 
@@ -251,6 +259,14 @@ $\color{#FF0000}{*}$ required
 ### `setTargetOverride()`
 
 Sets this gaze's target override
+
+If this is a Vector2, it moves your eyes to that position on the face, starting from 0, 0 being the center, 1, 1 being upper left, and -1, -1 being lower left.
+
+If this is a Vector3, makes the eyes track that block coordinate.
+
+If this is an entity, makes the eyes track that entity.
+
+If this is nil, unsets the current override.
 
 **Parameters:**
 
@@ -461,15 +477,27 @@ This class uses methods from [FOXGaze.Generic](#foxgazegeneric)
 
 ### `element`
 
+The eye ModelPart
+
 ### `left`
+
+How far to the left this eye can move from its initial position
 
 ### `right`
 
+How far to the right this eye can move from its initial position
+
 ### `up`
+
+How far up this eye can move from its initial position
 
 ### `down`
 
+How far down this eye can move from its initial position
+
 ### `side`
+
+If this eye is on the side of the head
 
 # FOXGaze.Animation
 
@@ -479,9 +507,15 @@ This class uses methods from [FOXGaze.Generic](#foxgazegeneric)
 
 ### `horizontal`
 
+The horizontal animation
+
 ### `vertical`
 
+The vertical animation
+
 ### `dampen`
+
+How much dampening should be applied when lerping the animations
 
 # FOXGaze.UV
 
@@ -491,6 +525,8 @@ This class uses methods from [FOXGaze.Generic](#foxgazegeneric)
 
 ### `element`
 
+The ModelPart to apply UV transformations to
+
 # FOXGaze.Blink
 
 This class uses methods from [FOXGaze.Generic](#foxgazegeneric)
@@ -498,3 +534,5 @@ This class uses methods from [FOXGaze.Generic](#foxgazegeneric)
 ## Fields
 
 ### `animation`
+
+The blinking animation
