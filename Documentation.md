@@ -349,7 +349,7 @@ This gaze's configs
 | `socialInterest` | number  | `0.8`   | A number from 0 to 1, how interested this gaze is in entities, 0 being completely uninterested                |
 | `soundInterest`  | number  | `0.5`   | A number from 0 to 1, how interested this gaze is in sounds, 0 being completely uninterested                  |
 | `gazeCooldown`   | number  | `20`    | After an action takes focus (e.g., played sound or chat message), how many ticks until another can take focus |
-| `actionCooldown` | number  | `20`    | How long after swinging, moving fast, or looking at an entity should gaze lose focus and become random |
+| `actionCooldown` | number  | `100`   | How long after swinging, moving fast, or looking at an entity should the gaze switch to something else        |
 | `lookInterval`   | number  | `5`     | How often in ticks the gaze has a chance to change                                                            |
 | `lookChance`     | number  | `0.1`   | A number from 0 to 1, the chance at which the gaze will automatically change                                  |
 | `blinkFrequency` | number  | `7`     | How often in ticks the gaze has a chance to blink                                                             |
