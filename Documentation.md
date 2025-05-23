@@ -368,6 +368,14 @@ Stores all the created eyes, anims, UVs, and blinks for this gaze
 
 Whether this gaze is considered the primary gaze. The primary gaze directly sets the vanilla head's offset rotation
 
+### `head`
+
+The head ModelPart
+
+### `eyePivot`
+
+A pivot where your eyes are on the head ModelPart
+
 # FOXGaze.Generic
 
 These methods can run on ALL gaze objects
