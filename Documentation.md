@@ -344,6 +344,8 @@ Sets the current gaze as primary, allowing this gaze to set the vanilla head off
 
 This gaze's configs
 
+A more in-depth guide to configs can be found [here](https://github.com/Bitslayn/Gaze/wiki/3.-Configuring-your-gaze)
+
 | Field            | Type    | Default | Description                                                                                                   |
 | ---------------- | ------- | ------- | ------------------------------------------------------------------------------------------------------------- |
 | `socialInterest` | number  | `0.8`   | A number from 0 to 1, how interested this gaze is in entities, 0 being completely uninterested                |
